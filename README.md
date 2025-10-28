@@ -52,8 +52,11 @@ src/
 # Install dependencies
 npm install
 
-# Production build and run
-npm run build && npm run start
+# Production build
+npm run build 
+
+# Production run
+npm run start
 ```
 GraphQL endpoint: `http://localhost:4000/graphql`
 
@@ -74,8 +77,8 @@ query {
 
 ### Complete travel planning
 ```graphql
-query TravelRecommendation($cityName: String!) {
-  travelRecommendation(cityName: $cityName) {
+query {
+  travelRecommendation(cityName: "Cape Town") {
     activities {
       activity
       rank
